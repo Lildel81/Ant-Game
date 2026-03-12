@@ -22,6 +22,6 @@
     <booleanAttribute key="org.eclipse.jdt.launching.DEFAULT_CLASSPATH" value="false"/>
     <stringAttribute key="org.eclipse.jdt.launching.MAIN_TYPE" value="com.codename1.impl.javase.Simulator"/>
     <stringAttribute key="org.eclipse.jdt.launching.MODULE_NAME" value="A1Prj"/>
-    <stringAttribute key="org.eclipse.jdt.launching.PROGRAM_ARGUMENTS" value="com.mycompany.a1.Starter"/>
+    <stringAttribute key="org.eclipse.jdt.launching.PROGRAM_ARGUMENTS" value="com.mycompany.a2.Starter"/>
     <stringAttribute key="org.eclipse.jdt.launching.PROJECT_ATTR" value="A1Prj"/>
 </launchConfiguration>
