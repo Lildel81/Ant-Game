@@ -25,6 +25,12 @@ public abstract class GameObject extends GameWorld {
 	
 	public abstract void tick();
 	
+	public abstract void setFoodLevel(int foodLevel);
+	
+	public abstract void setColor(int color);
+	
+	public abstract void setLocation(double x, double y);
+	
 	//getters
 	public int getSize() {
 		return size;
@@ -55,18 +61,16 @@ public abstract class GameObject extends GameWorld {
 		this.size = size;
 	}
 	
-	public void setColor(int color) {
-		this.color = color;
-	}
+	
 	
 	public void setName(String name) {
 		this.name = name;
 	}
 	
-	public void setLocation(double x, double y) {
+	/*public void setLocation(double x, double y) {
 		
 		this.x = x;
 		this.y = y;
 		this.location = new Point((int)x, (int)y);
-	}
+	}*/
 }

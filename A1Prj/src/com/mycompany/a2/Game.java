@@ -19,7 +19,7 @@ public class Game extends Form {
 	private GameWorld gw;
 	private MapView mv;
 	private ScoreView sv;
-	private boolean awaitingQuitConfirmation = false;
+	//private boolean awaitingQuitConfirmation = false;
 	
 
 	public Game() {
@@ -143,10 +143,10 @@ public class Game extends Form {
 
 	
 
-	public void quitGame() {
+	/*public void quitGame() {
 		System.out.println("Please confirm you wish to quick the game      y/n");
 		awaitingQuitConfirmation = true;
-	}
+	}*/
 	
 	//helper to style the side buttons and tick button
 	public void styleSideButtons(Button b) {

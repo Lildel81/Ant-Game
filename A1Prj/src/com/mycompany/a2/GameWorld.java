@@ -14,7 +14,7 @@ public class GameWorld extends Observable{
 	private int clockTime = 0;
 	private int livesRemaining;
 	private Ant ant;
-	boolean sound;
+	private boolean sound;
 	
 	
 	Random rand = new Random();

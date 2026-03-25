@@ -35,6 +35,26 @@ public class Spider extends Movable{
 		
 	}
 	
+	@Override
+	public void consumeFood(FoodStation fs) {
+		
+	}
+	
+	@Override
+	public void setFoodLevel(int foodLevel) {
+	}
+	
+	
+	@Override
+	public void setColor(int color) {
+	}
+	
+	@Override
+	public void setLocation(double x, double y) {
+		
+	}
+	
+	
 	private void bounceIfNeeded(double newX, double newY) {
 		int heading = getHeading();
 		

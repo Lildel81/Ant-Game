@@ -101,7 +101,7 @@ public class ScoreView extends Container implements Observer {
 		
 	}
 	//helper to style the labels.
-	void labelColor(Label l) {
+	private void labelColor(Label l) {
 		l.getAllStyles().setFgColor(ColorUtil.BLUE);
 		l.getAllStyles().setMargin(Component.LEFT,  30);
 		l.getAllStyles().setMargin(Component.RIGHT,  30);

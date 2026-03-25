@@ -88,6 +88,16 @@ public class Ant extends Movable implements IFoodie{
 		
 	}
 	
+	@Override
+	public void setLocation(double x, double y) {
+		
+	}
+	
+	@Override
+	public void setColor(int color) {
+		
+	}
+	
 	public void reduceNumberOfLives() {
 		numberOfLives --;
 	}
@@ -119,11 +129,11 @@ public class Ant extends Movable implements IFoodie{
 	}
 	
 	public void turnRight() {
-		super.setHeading((super.getHeading() - 5 + 360) % 360);
+		super.setHeading((super.getHeading() + 5 + 360) % 360);
 	}
 	
 	public void turnLeft() {
-		super.setHeading((super.getHeading() + 5) % 360);
+		super.setHeading((super.getHeading() - 5) % 360);
 	}
 	
 	public void reduceFoodLevel() {
@@ -157,6 +167,7 @@ public class Ant extends Movable implements IFoodie{
 	
 	
 	// collision methods
+	@Override
 	public void consumeFood(FoodStation fs) {
 		System.out.println("Station Capacity: "+fs.getCapacity());
 		foodLevel = Math.min(100,  foodLevel + fs.getCapacity());

@@ -4,6 +4,7 @@ public abstract class Movable extends GameObject{
 
 	private int heading;
 	private int speed;
+	private int foodLevel;
 	
 	public Movable(String name, int size, int color, double x, double y, int heading, int speed) {
 		super(name,  size,  color,  x,  y);
@@ -35,7 +36,29 @@ public abstract class Movable extends GameObject{
 		this.speed = speed;
 	}
 	
+	@Override
+	public void tick() {
+		
+	}
+	
+	@Override
+	public void setFoodLevel(int foodLevel) {
+		
+	}
+	
+	@Override
+	public void setColor(int color) {
+		
+	}
+	
+	@Override
+	public void setLocation(double x, double y) {
+		
+	}
+	
 	//abstract method
 	public abstract void move();
+	public abstract void consumeFood(FoodStation fs);
 	
 }
+	

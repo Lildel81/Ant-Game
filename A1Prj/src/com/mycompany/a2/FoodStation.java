@@ -39,6 +39,21 @@ public class FoodStation extends Fixed{
 		
 	}
 	
+	@Override
+	public void setFoodLevel(int foodLevel) {
+		
+	}
+	
+	@Override
+	public void setColor(int color) {
+		
+	}
+	
+	@Override
+	public void setLocation(double x, double y) {
+		
+	}
+	
 	public String toString() {
 		int r = ColorUtil.red(getColor());
 		int g = ColorUtil.green(getColor());
